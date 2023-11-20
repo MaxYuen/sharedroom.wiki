@@ -2,6 +2,7 @@ Welcome to the sharedroom wiki!
 > 提示：文章写完后，目录可以自动生成，如何生成可参考右边的帮助文档
 
 @[[TOC](https://github.com/MaxYuen/sharedroom/wiki/%E6%96%87%E7%AB%A0%E7%9B%AE%E5%BD%95)](文章目录)
+
 该系统适合于希望在共享空间（如共享自习室、共享棋牌室、共享台球室）创业的人群，包括：
 
   1. 它支持单个门店的管理 
